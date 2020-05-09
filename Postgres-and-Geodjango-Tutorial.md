@@ -1,6 +1,4 @@
-# GeoDjango and Postgres Tutorial
-
-_by Theodor Marcu (Reach out if you have questions!)_
+Author: @theodormarcu
 
 Taken from https://medium.com/agatha-codes/painless-postgresql-django-d4f03364989 and adapted.
 
