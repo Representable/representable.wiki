@@ -1,4 +1,4 @@
-Author: @theodormarcu
+Author: Theodor Marcu
 
 Taken from https://medium.com/agatha-codes/painless-postgresql-django-d4f03364989 and adapted.
 
