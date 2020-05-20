@@ -20,4 +20,4 @@ You've been assigned to review a PR. Now what?
 In rare cases, there may be a bug in production that needs immediate attention before the next release. Ideally, we would simply roll back the release. If this is not possible, we would open a PR directly to production for someone to quickly (but carefully) take a look. This process may change in future as we better understand how to address rollout problems.
 
 ### Releasing to Production
-In most cases, DevOps is responsible for merging the current state of the master branch to the production branch on the rollout deadline. Any pushes to production trigger an auto deployment to Heroku. 
+DevOps is responsible for merging the current state of the master branch to the production branch on the rollout deadline. Any pushes to production trigger an auto deployment to Heroku. 
