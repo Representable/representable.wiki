@@ -1,9 +1,10 @@
 ## Production workflow
 * At the beginning of every sprint, we'll create a feature roadmap and add corresponding GitHub issues under a given milestone. We'll also set a deadline that marks the day when we'll rollout these features
 * DevOps is responsible for making sure all issues are created, assigned, and added to the sprint feature tracker.
-* When you're starting a new feature, open a branch off the master branch to start making your changes with the relevant issue in mind.
+
 
 ### Coding
+* When you're starting a new feature, open a branch off the master branch to start making your changes with the relevant issue in mind.
 * When you're ready to open a PR, open a PR to the master or to a chosen dev branch for features that aren't ready to be merged with the master branch yet. Try to make the PR as small as possible so that your reviewer can easily see what you've done. Be descriptive in your PR! Include screenshots if possible. Write "resolves #<issue_number>" at the end of your PR to automatically close the issue when the PR is merged. 
 * You need at least one review for any PR to a branch that is not master.
 
