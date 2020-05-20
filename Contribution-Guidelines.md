@@ -17,7 +17,7 @@ You've been assigned to review a PR. Now what?
 * **Approve/request changes/comment:** Once you're done with the above steps, choose whether to approve changes, request changes (be specific!) or comment for clarification. 
 
 ### Merging an Approved PR
-Once your reviewer(s) have approved your PR, you can merge with master. Try to merge in a timely manner, soon after reviewers have approved the PR, unless there are merge conflicts. Note: it should always be the person who open the PR that merges it so that they have ownership over their own changes (and get full credit for it). 
+Once your reviewers have approved your PR, you can merge with master. Try to merge in a timely manner, soon after reviewers have approved the PR, unless there are merge conflicts. Note: it should always be the person who opened the PR that merges it so that they have ownership over their own changes (and get full credit for it). 
 
 ### Pushing Fixes
 In rare cases, there may be a bug in production that needs immediate attention before the next release. Ideally, we would simply roll back the release. If this is not possible, we would open a PR directly to production for someone to quickly (but carefully) take a look. This process may change in future as we better understand how to address rollout problems.
