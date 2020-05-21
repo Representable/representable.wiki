@@ -1,6 +1,6 @@
 ## Production workflow
 * At the beginning of every sprint, we'll create a feature roadmap and add corresponding GitHub issues under a given milestone. We'll also set a deadline that marks the day when we'll rollout these features.
-* DevOps is responsible for making sure all issues are created, assigned, and added to the sprint feature tracker.
+* DevOps (currently @lauren-johnston or @arorasomya) are responsible for making sure all issues are created, assigned, and added to the sprint feature tracker.
 
 
 ### Coding
@@ -24,4 +24,4 @@ Once your reviewers have approved your PR, you can merge with master. Try to mer
 In rare cases, there may be a bug in production that needs immediate attention before the next release. Ideally, we would simply roll back the release. If this is not possible, we would open a PR directly to production for someone to quickly (but carefully) take a look. This process may change in future as we better understand how to address rollout problems.
 
 ### Releasing to Production
-DevOps is responsible for merging the current state of the master branch to the production branch on the rollout deadline. Any pushes to production trigger an auto deployment to Heroku. 
+The DevOps team is responsible for merging the current state of the master branch to the production branch on the rollout deadline. Any pushes to production trigger an auto deployment to Heroku. Most contributors will not have direct push access to the production branch to prevent rollout confusion. If you're interested in managing this process, and are a current contributor, however, DevOps would love to have you join the team :) 
