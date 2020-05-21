@@ -1,6 +1,6 @@
 ## Production workflow
 * At the beginning of every sprint, we'll create a feature roadmap and add corresponding GitHub issues under a given milestone. We'll also set a deadline that marks the day when we'll rollout these features.
-* DevOps (currently @lauren-johnston or @arorasomya) are responsible for making sure all issues are created, assigned, and added to the sprint feature tracker.
+* DevOps (currently @lauren-johnston and @arorasomya) are responsible for making sure all issues are created, assigned, and added to the sprint feature tracker.
 
 
 ### Coding
