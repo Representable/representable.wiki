@@ -1,1 +1,1 @@
-Welcome to the Representable Wiki!
+Welcome to the Representable Wiki! The docs have moved to docs.representable.org. 
